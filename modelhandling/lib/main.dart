@@ -4,6 +4,7 @@ import 'package:modelhandling/screen/login_screen.dart';
 import 'package:modelhandling/screen/product_screen.dart';
 import 'package:modelhandling/screen/student_screen.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import 'package:modelhandling/screen/chat_screen.dart';
 
 void main() async{
   WidgetsFlutterBinding.ensureInitialized();
@@ -25,7 +26,7 @@ class MyApp extends StatelessWidget {
 
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const LoginPage(),
+      home: const ChatPage(username: 'Baba',),
     );
   }
 }
